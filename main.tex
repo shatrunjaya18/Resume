@@ -1,0 +1,169 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[margin=0.6in]{geometry}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\setlist[itemize]{noitemsep,topsep=1pt,leftmargin=*}
+
+% SECTION FORMAT
+\newcommand{\ressection}[1]{
+\vspace{4pt}
+\textbf{\large #1}
+\vspace{2pt}
+\hrule
+\vspace{4pt}
+}
+
+% PROJECT FORMAT
+\newcommand{\resproject}[4]{
+\textbf{#1} \hfill #2 \\
+\textit{#3} \hfill \href{#4}{Github} \\
+\vspace{-6pt}
+}
+
+\begin{document}
+
+% HEADER
+
+\parbox{2.3cm}{
+\includegraphics[width=2cm]{jntu_logo.png}
+}
+\parbox{\dimexpr\linewidth-2.6cm\relax}{
+
+\begin{tabularx}{\linewidth}{X r}
+
+\textbf{\Large Shatrunjaya Kumar} & +91-XXXXXXXXXX \\
+
+Roll No.: 22CSEXXXX &
+\href{mailto:shatrunjayakumar@gmail.com}{shatrunjayakumar@gmail.com} \\
+
+B.Tech – Computer Science and Engineering &
+\href{https://github.com/shatrunjayakumar}{Github} $|$
+\href{https://leetcode.com}{LeetCode} $|$
+\href{https://kaggle.com}{Kaggle} \\
+
+Jawaharlal Nehru Technological University Hyderabad &
+\href{https://linkedin.com}{LinkedIn}
+
+\end{tabularx}
+
+}
+
+\vspace{2pt}
+
+% PROFILE
+
+\ressection{Profile}
+
+Computer Science undergraduate at Jawaharlal Nehru Technological University Hyderabad with training in AI/ML through programs at IIT Madras and IIIT Hyderabad. Experienced in building computer vision systems for real-world applications including crowd safety monitoring and health analytics.
+
+% EDUCATION
+
+\ressection{Education}
+
+\begin{tabularx}{\linewidth}{|l|X|c|c|}
+\hline
+\textbf{Degree} & \textbf{Institute} & \textbf{CGPA/\%} & \textbf{Year} \\
+\hline
+B.Tech Computer Science Engineering & JNTUH & 8.2 (Current) & 2022-Present \\
+\hline
+BS Data Science (Foundation Level) & IIT Madras & Completed & 2023-2025 \\
+\hline
+Senior Secondary & State Board & 94\% & 2022 \\
+\hline
+Secondary & State Board & 95\% & 2020 \\
+\hline
+\end{tabularx}
+
+% PROJECTS
+
+\ressection{Projects}
+
+\resproject
+{Computer Vision System for Eye Strain Monitoring}
+{Jan 2026 -- Feb 2026}
+{Python, OpenCV, MediaPipe}
+{https://github.com/shatrunjayakumar}
+
+\begin{itemize}
+\item Built real-time eye strain detection system using MediaPipe facial landmarks.
+\item Implemented blink detection achieving \textbf{92\% accuracy}.
+\item Designed posture monitoring with real-time alerts.
+\item Processed webcam input at \textbf{20+ FPS}.
+\end{itemize}
+
+\vspace{2pt}
+
+\resproject
+{Crowd Stampede Risk Prediction}
+{Nov 2025 -- Dec 2025}
+{Python, OpenCV}
+{https://github.com/shatrunjayakumar}
+
+\begin{itemize}
+\item Developed crowd density monitoring using surveillance videos.
+\item Implemented congestion detection for early warning alerts.
+\item System capable of monitoring \textbf{50+ individuals per frame}.
+\end{itemize}
+
+\vspace{2pt}
+
+\resproject
+{Traffic Violation Detection using YOLOv8}
+{Mar 2026 -- Apr 2026}
+{Python, YOLOv8, OpenCV}
+{https://github.com/shatrunjayakumar}
+
+\begin{itemize}
+\item Built traffic monitoring system using YOLOv8 object detection.
+\item Trained on \textbf{5,000+ annotated traffic images}.
+\item Achieved \textbf{90\% detection accuracy} in video streams.
+\end{itemize}
+
+% SKILLS
+
+\ressection{Skills}
+
+\begin{itemize}
+\item \textbf{Programming:} Python, C
+\item \textbf{AI/ML:} Machine Learning, Deep Learning, Computer Vision
+\item \textbf{Libraries:} OpenCV, Scikit-learn, NumPy, Pandas
+\item \textbf{Frameworks:} TensorFlow, PyTorch (Basics)
+\item \textbf{Tools:} Git, GitHub, VS Code
+\end{itemize}
+
+% CERTIFICATIONS
+
+\ressection{Certifications}
+
+\begin{itemize}
+\item AI/ML Student Training Program – IIIT Hyderabad
+\item BS Data Science Foundations – IIT Madras
+\end{itemize}
+
+% POSITIONS
+
+\ressection{Positions of Responsibility}
+
+\begin{itemize}
+\item \textbf{AI/ML Project Lead} \hfill 2025--Present
+\item \textbf{Technical Team Member – Coding Club} \hfill 2024--Present
+\end{itemize}
+
+% COURSES
+
+\ressection{Key Courses}
+
+\begin{itemize}
+\item Linear Algebra, Probability, Calculus
+\item Data Structures, DBMS, Operating Systems
+\item Machine Learning Foundations
+\end{itemize}
+
+\end{document}
